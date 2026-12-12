@@ -1,0 +1,12 @@
+build/
+*.exe
+*.obj
+*.pdb
+.vs/
+__pycache__/
+# reproduce.py 가 data/raw 타일 캐시로 다시 만든다 (각 11MB)
+data/*_z17.bmp
+# 영상은 제출 zip 에만 넣는다 (GitHub 파일 한도 100MB)
+video/*.mp4
+# 직접 시험해 본 출력
+my_dots.bmp
