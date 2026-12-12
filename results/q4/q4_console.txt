@@ -1,0 +1,12 @@
+Q4: tight box 544x772 (p 0.215 -> 0.477), coarse control area 199872 (truth 200215)
+  mt_full_box      slope -0.501  R^2 0.9995
+  mt_tight_box     slope -0.508  R^2 0.9988
+  stratified       slope -0.736  R^2 0.9991
+  halton           slope -0.728  R^2 0.9997
+  control_variate  slope -0.498  R^2 0.9994
+  stop r=0.20 fixed_oracle_n             mean N 350  min N 350  coverage 0.947  early 0.000
+  stop r=0.20 check_every_10             mean N 356  min N 210  coverage 0.958  early 0.000
+  stop r=0.20 check_every_100_min_1000   mean N 403  min N 350  coverage 0.959  early 0.000
+  stop r=0.05 fixed_oracle_n             mean N 5599  min N 5599  coverage 0.945  early 0.000
+  stop r=0.05 check_every_10             mean N 5607  min N 4900  coverage 0.944  early 0.000
+  stop r=0.05 check_every_100_min_1000   mean N 5653  min N 4900  coverage 0.944  early 0.000

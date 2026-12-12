@@ -1,0 +1,6 @@
+method,slope,intercept,r_squared
+mt_full_box,-0.500695,0.287706,0.999451
+mt_tight_box,-0.508483,0.0541772,0.998791
+stratified,-0.736461,0.413568,0.999084
+halton,-0.72837,0.364927,0.999652
+control_variate,-0.497771,-0.49193,0.999355

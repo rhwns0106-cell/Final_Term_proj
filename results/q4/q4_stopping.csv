@@ -1,0 +1,7 @@
+rule,target_rel,repeats,mean_points,min_points_used,ci95_coverage,rms_rel_err,early_stop_share
+fixed_oracle_n,0.2,4000,350,350,0.94675,0.10165275,0
+check_every_10,0.2,4000,356.065,210,0.958,0.10441455,0
+check_every_100_min_1000,0.2,4000,403.25,350,0.95925,0.093993527,0
+fixed_oracle_n,0.05,4000,5599,5599,0.94525,0.025831392,0
+check_every_10,0.05,4000,5607.1225,4900,0.94425,0.025966658,0
+check_every_100_min_1000,0.05,4000,5652.8,4900,0.94425,0.02583556,0

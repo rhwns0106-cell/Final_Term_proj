@@ -1,0 +1,9 @@
+quantity,value,rel_to_ellipsoid,note
+sphere_mean_radius_m2,719650.757060,-0.000429,지구를 평균 반지름 구로
+ellipsoid_wgs84_m2,719959.907698,0.000000,WGS84 타원체 (기준)
+sphere_equatorial_radius_m2,721262.019714,0.001809,Web Mercator 축척이 가정하는 구
+mercator_pixel_factor,0.998195,,"M*N/a^2, Mercator 픽셀 넓이 보정"
+z16_shoelace_px_corrected_m2,719948.615407,-0.000016,픽셀 다각형 신발끈 * 보정
+z16_painted_corrected_m2,722642.188439,0.003726,칠한 BMP 픽셀 세기 * 보정
+z17_shoelace_px_corrected_m2,719948.615207,-0.000016,픽셀 다각형 신발끈 * 보정
+z17_painted_corrected_m2,721338.317706,0.001915,칠한 BMP 픽셀 세기 * 보정
