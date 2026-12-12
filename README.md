@@ -37,7 +37,6 @@ OpenStreetMap 지도를 BMP로 만들고, 경희대 국제캠퍼스 영역에 �
 | OS | Windows 11 (10.0.26300) |
 | C++ | C++17, MSVC 19.50 (Visual Studio 2026 Community), CMake 4.3.1, Release 빌드 |
 | Python | 3.13.6, numpy 2.1.2, matplotlib 3.10.5, Pillow 11.0.0 |
-| 문서 생성 (선택) | python-pptx 1.0.2, python-docx 1.2.0, PowerPoint, Word |
 
 C++ 쪽은 표준 라이브러리와 강의 `bmpNew.h`만 쓴다. `bmpNew.h`가 `unsigned long`을 4바이트로 가정하므로 MSVC(Windows)에서 빌드한다.
 
@@ -105,7 +104,7 @@ MC - pixel     -0.040%
 | `data/` | 지도 BMP(확대 16단계), 칠한 영역, 경계 다각형, 축척. `raw/`는 OSM 원본 캐시 |
 | `results/` | 질문별 CSV, `figures/` 그래프 10장, `demo/` GIF, 점 찍은 BMP, `summary.md` |
 | `slides/`, `video/` | 발표자료(PDF, PPTX), 대본 |
-| `etc/` | AI 사용 기록, 계획서 원본(docx)과 생성 스크립트 |
+| `etc/` | AI 사용 기록 |
 
 zip에는 확대 17단계 BMP 3개(33MB)를 넣지 않았다. `python reproduce.py`가 `data/raw/tiles_z17/` 캐시로 다시 만든다.
 
