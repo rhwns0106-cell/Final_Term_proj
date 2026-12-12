@@ -1,0 +1,25 @@
+Q1: campus 200215 px of 929792 (p=0.2153)
+  mt19937_64 N=100       rms=1.907e-01 theory=1.909e-01 cover=0.943
+  mt19937_64 N=316       rms=1.030e-01 theory=1.074e-01 cover=0.956
+  mt19937_64 N=1000      rms=5.854e-02 theory=6.037e-02 cover=0.949
+  mt19937_64 N=3162      rms=3.448e-02 theory=3.395e-02 cover=0.952
+  mt19937_64 N=10000     rms=1.905e-02 theory=1.909e-02 cover=0.950
+  mt19937_64 N=31623     rms=1.053e-02 theory=1.073e-02 cover=0.961
+  mt19937_64 N=100000    rms=5.904e-03 theory=6.037e-03 cover=0.962
+  mt19937_64 N=316228    rms=3.396e-03 theory=3.395e-03 cover=0.940
+  mt19937_64 N=1000000   rms=1.857e-03 theory=1.909e-03 cover=0.940
+  mt19937_64 N=3162278   rms=1.166e-03 theory=1.073e-03 cover=0.935
+  mt19937_64 N=10000000  rms=6.257e-04 theory=6.037e-04 cover=0.940
+  mt19937_64 slope=-0.4949 (theory -0.5), R^2=0.9997
+  rand       N=100       rms=1.899e-01 theory=1.909e-01 cover=0.954
+  rand       N=316       rms=1.111e-01 theory=1.074e-01 cover=0.949
+  rand       N=1000      rms=6.334e-02 theory=6.037e-02 cover=0.941
+  rand       N=3162      rms=3.434e-02 theory=3.395e-02 cover=0.951
+  rand       N=10000     rms=1.958e-02 theory=1.909e-02 cover=0.949
+  rand       N=31623     rms=1.114e-02 theory=1.073e-02 cover=0.946
+  rand       N=100000    rms=6.322e-03 theory=6.037e-03 cover=0.935
+  rand       N=316228    rms=3.213e-03 theory=3.395e-03 cover=0.965
+  rand       N=1000000   rms=2.045e-03 theory=1.909e-03 cover=0.935
+  rand       N=3162278   rms=1.100e-03 theory=1.073e-03 cover=0.945
+  rand       N=10000000  rms=6.230e-04 theory=6.037e-04 cover=0.950
+  rand       slope=-0.4992 (theory -0.5), R^2=0.9997
