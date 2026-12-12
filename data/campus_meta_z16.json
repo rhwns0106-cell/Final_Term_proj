@@ -1,0 +1,14 @@
+{
+ "zoom": 16,
+ "width": 908,
+ "height": 1024,
+ "center_lat": 37.24344983609022,
+ "center_lon": 127.08117491879698,
+ "m_per_px": 1.9015411407290328,
+ "region_color_rgb": [
+  255,
+  0,
+  255
+ ],
+ "note": "m_per_px = Web Mercator \uc9c0\uc0c1 \ud574\uc0c1\ub3c4 156543.034*cos(lat)/2^z"
+}
